@@ -24,8 +24,6 @@ Herramientas utilizadas: ChatGPT (OpenAI) y Claude (Anthropic).
 
 ## Claude
 
-Consultas reconstruidas para confirmar con el historial de la herramienta.
-
 1. Quiero revisar la implementación de la caché para asegurarme de que realmente se evita el procesamiento del audio cuando una canción ya fue consultada. La caché debe almacenar únicamente las características acústicas, no el archivo MP3 ni el resultado de la clasificación. También quiero comprobar que las políticas FIFO y LRU actualicen correctamente el orden de las canciones y que los reemplazos se realicen solamente cuando se alcance la capacidad máxima.
 
 2. Ayúdame a revisar la estructura del programa de experimentos. Quiero cargar el modelo una sola vez, realizar una consulta inicial antes de comenzar las mediciones y generar una secuencia de solicitudes que pueda reutilizarse en todas las configuraciones. Cada prueba debe comenzar con una caché vacía y guardar sus resultados de manera independiente, sin modificar el funcionamiento del clasificador.
