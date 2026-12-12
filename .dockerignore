@@ -1,0 +1,10 @@
+venv/
+.venv/
+dataset/
+resultados/
+graficas/
+prompts/
+__pycache__/
+.git/
+*.zip
+*_original.py
